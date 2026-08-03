@@ -1,26 +1,26 @@
-Project Description:
-The File Management System is a simple command-line application built with Python. It allows users to perform basic file operations such as creating, viewing, reading, editing, and deleting text files using an interactive menu.
-This project is ideal for beginners learning Python file handling and exception handling.
+Project Description:<br>
+The File Management System is a simple command-line application built with Python. It allows users to perform basic file operations such as creating, viewing, reading, editing, and deleting text files using an interactive menu.<br>
+This project is ideal for beginners learning Python file handling and exception handling.<br>
 
-Features:
-Create a new file
-View all files in the current directory
-Read file contents
-Edit (append) file contents
-Delete a file
-Exception handling for common errors
-Menu-driven interface
+Features:<br>
+Create a new file<br>
+View all files in the current directory<br>
+Read file contents<br>
+Edit (append) file contents<br>
+Delete a file<br>
+Exception handling for common errors<br>
+Menu-driven interface<br>
 
-Technologies Used:
-Python 3
-OS Module
-File Handling
-Exception Handling
+Technologies Used:<br>
+Python 3<br>
+OS Module<br>
+File Handling<br>
+Exception Handling<br>
 
-Python Concepts Used:
-Functions
-Loops (while)
-Conditional Statements (if, elif, else)
+Python Concepts Used:<br>
+Functions<br>
+Loops (while)<br>
+Conditional Statements (if, elif, else)<br>
 File Handling (open)
 Exception Handling (try, except)
 OS Module (os.listdir(), os.remove())
